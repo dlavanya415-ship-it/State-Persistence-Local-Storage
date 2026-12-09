@@ -1,0 +1,6 @@
+{
+  "name": "Folio Archive",
+  "description": "A resilient research and bookmark vault with dual-storage persistence across localStorage and sessionStorage, schema versioning, strict input sanitization, and automated Vitest verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
